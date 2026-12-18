@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use sublet-mcp in your project, please credit it as below."
+title: "sublet-mcp: MCP server and CLI for the SUBLET hackathon marketplace"
+authors:
+  - alias: AVemmos
+repository-code: "https://github.com/AVemmos/sublet-mcp"
+url: "https://github.com/AVemmos/sublet-mcp"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-18
